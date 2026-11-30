@@ -5,7 +5,7 @@
 将部分源代码构建时间较长的镜像单独做成基础包：
 | 软件        | 版本   | 更新时间            | 仓库地址 |
 | ----------- | ------ | ------------------- | -------- |
-| IT-Tools | ea75c38 | 2026-11-23 10:22:41 | https://github.com/sharevb/it-tools |
+| IT-Tools | 4e3b86b | 2026-11-30 11:13:12 | https://github.com/sharevb/it-tools |
 | Composerize | 1.7.6/1.4.4/1.7.5| 2026-05-18 06:56:07| https://github.com/composerize/composerize |
 | ZeroTierOne | 1.16.2| 2026-05-29 07:19:37| https://github.com/zerotier/ZeroTierOne |
 | Caddy | 2.11.9| 2026-11-05 10:01:14| https://github.com/caddyserver/caddy |
