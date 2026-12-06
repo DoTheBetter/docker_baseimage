@@ -5968,7 +5968,7 @@ tools:
       custom-base: 自定义进制基数
       header-field: 位域
       header-binary: 二进制
-      header-base-n: {0} 进制
+      header-base-n: "{0} 进制"
       header-dec: 十进制
       clear-all: 全部清空
       remove: 移除 {0}
@@ -8171,7 +8171,7 @@ tools:
       label-decimals: '小数位数：'
       label-thousand-separators: '千位分隔符：'
       label-to: '转换至：'
-      tag-: =
+      tag-: "="
   acceleration-converter:
     title: 加速度单位转换器
     description: 在各类加速度单位之间进行数值转换
